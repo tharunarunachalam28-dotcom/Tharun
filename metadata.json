@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Shopping Calculator",
+  "description": "Snap one photo of multiple grocery items to detect each product, extract printed ₹ MRP prices with Gemini Vision, edit quantities or prices, and calculate your total.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

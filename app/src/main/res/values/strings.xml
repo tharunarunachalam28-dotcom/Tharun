@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AI Smart Shopping Calculator</string>
+    <string name="tab_scanner">Calculator</string>
+    <string name="tab_smart_match">Smart Search</string>
+    <string name="tab_history">History</string>
+    <string name="action_capture_photo">Capture Photo</string>
+    <string name="action_analyze_image">Analyze Image</string>
+    <string name="action_retake_photo">Retake Photo</string>
+    <string name="action_add_product">Add Product</string>
+    <string name="action_edit_price">Edit Price</string>
+    <string name="action_remove_product">Remove Product</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_calculate_total">Calculate Total</string>
+    <string name="action_export_pdf">Export PDF</string>
+    <string name="action_budget_settings">Budget Settings</string>
+    <string name="label_mrp_not_visible">MRP Not Visible</string>
+    <string name="label_grand_total">Grand Total</string>
+    <string name="error_no_internet">No internet connection detected. Check Wi-Fi or mobile data and tap Analyze Image to retry.</string>
+    <string name="error_camera_permission_denied">Camera permission is needed to snap a photo of your grocery items. You can grant it in settings or pick a photo from your gallery.</string>
+</resources>
